@@ -3,7 +3,7 @@
   "description": "<p>Code and source data for the study \"Proliferation and cellular composition shape the interpretation of a HIF-2α inhibition-derived gene signature in clear cell renal cell carcinoma\" (Jin, Fu and Liang).</p><p><strong>Code</strong> (<code>code/</code>): scripts that download the public inputs and reproduce every analysis and figure.</p><p><strong>Source data</strong> (<code>source_data/</code>): patient-level scores for every treatment arm, pseudobulk summaries by donor and cell compartment, frozen model parameters, patient-level predictions, the values plotted in every figure, the mapping of the source gene list to the 269 members of the signature and the 19,167-gene ranking background.</p><p>All inputs are public (GEO GSE159115 and GSE242299, ArrayExpress E-MTAB-3267, the cBioPortal datahub and supplementary tables of the original publications). No patient-level data from belzutifan trials are used or included.</p><p>The code is released under the MIT License. The derived tables in <code>source_data/</code> are released under CC BY 4.0; columns reproduced from the public inputs remain subject to the terms of their sources. See README.md.</p>",
   "upload_type": "software",
   "access_right": "open",
-  "license": "MIT",
+  "license": "mit",
   "creators": [
     {
       "name": "Jin, Junru",
