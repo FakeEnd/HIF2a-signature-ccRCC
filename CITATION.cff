@@ -15,7 +15,7 @@ authors:
 version: 1.0.0
 date-released: "2026-12-23"
 license: MIT
-repository-code: "https://github.com/FakeEnd/HIF269"
+repository-code: "https://github.com/FakeEnd/HIF2a-signature-ccRCC"
 abstract: "Code that downloads the public inputs and reproduces every analysis and figure of the study, and the source data behind every figure: patient-level scores for every treatment arm, pseudobulk summaries by donor and cell compartment, frozen model parameters and patient-level predictions."
 keywords:
   - clear cell renal cell carcinoma

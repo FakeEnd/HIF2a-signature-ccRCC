@@ -1,4 +1,4 @@
-# HIF269: code and source data
+# A HIF-2α inhibition-derived gene signature in clear cell renal cell carcinoma: code and source data
 
 Code and source data for the study
 
