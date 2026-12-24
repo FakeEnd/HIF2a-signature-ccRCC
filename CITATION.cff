@@ -13,7 +13,8 @@ authors:
     given-names: Qian
     affiliation: "Department of Pathology, University of Texas Southwestern Medical Center, Dallas, Texas, USA"
 version: 1.0.0
-date-released: "2026-12-23"
+doi: 10.5281/zenodo.25587537
+date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/FakeEnd/HIF2a-signature-ccRCC"
 abstract: "Code that downloads the public inputs and reproduces every analysis and figure of the study, and the source data behind every figure: patient-level scores for every treatment arm, pseudobulk summaries by donor and cell compartment, frozen model parameters and patient-level predictions."

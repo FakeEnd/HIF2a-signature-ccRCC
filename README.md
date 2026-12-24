@@ -1,5 +1,7 @@
 # A HIF-2α inhibition-derived gene signature in clear cell renal cell carcinoma: code and source data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25587537.svg)](https://doi.org/10.5281/zenodo.25587537)
+
 Code and source data for the study
 
 > Jin J.\*, Fu H.\*, Liang Q. Proliferation and cellular composition shape the interpretation of a
@@ -114,5 +116,7 @@ clinical covariates) remain subject to the terms of their sources, listed above.
 
 ## Citation
 
-Please cite the article and this repository. `CITATION.cff` gives the reference for the repository;
-the reference for the article and the DOI of the archived release will be added here.
+Please cite the article and this repository. The releases are archived at Zenodo:
+https://doi.org/10.5281/zenodo.25587537 (all versions; this DOI resolves to the latest release).
+Version 1.0.0 is https://doi.org/10.5281/zenodo.25587538. `CITATION.cff` gives the reference for the
+repository; the reference for the article will be added here on publication.
