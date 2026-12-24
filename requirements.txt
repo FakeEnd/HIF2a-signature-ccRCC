@@ -1,0 +1,13 @@
+# Analysis scripts (code/analysis). The published results were obtained with Python 3.9.6
+# and the pinned versions below.
+pandas==2.3.3
+numpy==2.0.2
+scipy==1.13.1
+lifelines==0.30.0
+h5py
+pyarrow
+openpyxl
+
+# Figures (code/make_figures.py)
+matplotlib
+pillow

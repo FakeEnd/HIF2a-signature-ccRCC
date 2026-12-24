@@ -1,0 +1,20 @@
+library,cells_in_author_matrix,read_ok,reproduced,note,matrix_shape,block,one_block,feature_names_identical_fraction,total_umi_equal
+T2_1,4906,False,False,ValueError: Line 582520: Invalid integer value.,,,,,
+T2_2,1521,True,True,,33538x147456,27.0,True,0.9993,True
+T3_1,1523,True,False,,33538x147456,5.0,True,0.9993,False
+T3_2,1662,True,True,,33538x147456,31.0,True,0.9993,True
+T4_2,1796,True,True,,33538x147456,32.0,True,0.9993,True
+T5_1,3743,True,True,,33538x147456,15.0,True,0.9993,True
+T5_2,955,True,True,,33538x147456,11.0,True,0.9993,True
+T6_1,1244,True,True,,33538x147456,16.0,True,0.9993,True
+T6_2,2607,True,True,,33538x147456,17.0,True,0.9993,True
+T6_3,665,True,True,,33538x147456,12.0,True,0.9993,True
+T7_1,2369,True,True,,33538x147456,19.0,True,0.9993,True
+T7_2,2405,True,True,,33538x147456,18.0,True,0.9993,True
+T7_3,2486,True,True,,33538x147456,13.0,True,0.9993,True
+T8_1,2582,True,True,,33538x147456,21.0,True,0.9993,True
+T8_2,1220,True,True,,33538x147456,20.0,True,0.9993,True
+T8_3,1384,True,True,,33538x147456,14.0,True,0.9993,True
+T9_1,1994,True,True,,33538x147456,23.0,True,0.9993,True
+T9_2,1992,True,True,,33538x147456,24.0,True,0.9993,True
+T9_3,2037,True,True,,33538x147456,25.0,True,0.9993,True

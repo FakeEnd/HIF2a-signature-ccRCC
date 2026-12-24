@@ -1,0 +1,11 @@
+trial,arm,drug_class,patients,pfs_events,censored
+JAVELIN Renal 101,Sunitinib,VEGFR TKI,372,201,171
+IMmotion150,Sunitinib,VEGFR TKI,89,55,34
+Beuselinck,Sunitinib,VEGFR TKI,53,39,14
+JAVELIN Renal 101,Avelumab + axitinib,PD-(L)1 combination,354,157,197
+IMmotion150,Atezolizumab + bevacizumab,PD-(L)1 combination,88,58,30
+IMmotion150,Atezolizumab,PD-(L)1 alone,86,51,35
+CheckMate 025,Nivolumab,PD-(L)1 alone,120,105,15
+CheckMate 010,Nivolumab,PD-(L)1 alone,45,41,4
+CheckMate 009,Nivolumab,PD-(L)1 alone,16,13,3
+CheckMate 025,Everolimus,mTOR inhibitor,130,117,13

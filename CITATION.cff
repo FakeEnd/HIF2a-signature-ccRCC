@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the repository as below, together with the article."
+title: "HIF269: code and source data for 'Proliferation and cellular composition shape the interpretation of a HIF-2α inhibition-derived gene signature in clear cell renal cell carcinoma'"
+type: software
+authors:
+  - family-names: Jin
+    given-names: Junru
+    affiliation: "Lyda Hill Department of Bioinformatics, University of Texas Southwestern Medical Center, Dallas, Texas, USA"
+  - family-names: Fu
+    given-names: Haoyong
+    affiliation: "Department of Pathology, University of Texas Southwestern Medical Center, Dallas, Texas, USA"
+  - family-names: Liang
+    given-names: Qian
+    affiliation: "Department of Pathology, University of Texas Southwestern Medical Center, Dallas, Texas, USA"
+version: 1.0.0
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/FakeEnd/HIF269"
+abstract: "Code that downloads the public inputs and reproduces every analysis and figure of the study, and the source data behind every figure: patient-level scores for every treatment arm, pseudobulk summaries by donor and cell compartment, frozen model parameters and patient-level predictions."
+keywords:
+  - clear cell renal cell carcinoma
+  - belzutifan
+  - hypoxia-inducible factor 2α
+  - gene expression signature
+  - proliferation
+  - MKI67
+  - progression-free survival
+  - single-cell RNA sequencing
+  - prognostic biomarker

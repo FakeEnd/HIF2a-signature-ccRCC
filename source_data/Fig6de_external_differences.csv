@@ -1,0 +1,5 @@
+cohort,comparison,reference,challenger,penalty,brier_reference_minus_challenger,brier_ci_low,brier_ci_high,c_challenger_minus_reference,c_ci_low,c_ci_high
+IMmotion150,Add HIF269 to the MKI67-only linear Cox model,MKI67 linear Cox,Two-input linear Cox,0.001,0.0638508472260125,0.0186917612698888,0.111993083998181,-0.0242105263157894,-0.0708098618751774,0.0213717633241275
+IMmotion150,Replace the two-input linear Cox model with the neural Cox model,Two-input linear Cox,Two-input neural Cox,0.001,-0.0998080297432024,-0.1612889345344081,-0.0438234959863682,0.0196491228070175,-0.0801233258995827,0.1166537920737155
+Beuselinck,Add HIF269 to the MKI67-only linear Cox model,MKI67 linear Cox,Two-input linear Cox,0.001,0.0005958780255021,-0.0241377477615999,0.0252608590943597,0.0027726432532347,-0.0673755914345642,0.0818723429734746
+Beuselinck,Replace the two-input linear Cox model with the neural Cox model,Two-input linear Cox,Two-input neural Cox,0.001,-0.094206945742484,-0.1919883460194161,-0.0046796533569982,-0.1654343807763401,-0.3241879976196256,0.0025677080738934

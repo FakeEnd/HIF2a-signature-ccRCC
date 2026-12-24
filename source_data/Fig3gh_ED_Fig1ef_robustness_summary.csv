@@ -1,0 +1,17 @@
+cohort,comparator,analysis,n,n_negative,median,wilcoxon_exact_p,null_mean,null_sd,null_sets_at_or_below_observed,n_null_sets
+GSE159115,Immune,268-gene score,7,7.0,-0.0693094400503936,0.015625,,,,
+GSE159115,Immune,"263-gene score, P5 genes removed",7,7.0,-0.0669443419705267,0.015625,,,,
+GSE159115,Myeloid,268-gene score,7,6.0,-0.0328618420782825,0.046875,,,,
+GSE159115,Myeloid,"263-gene score, P5 genes removed",7,6.0,-0.0305049417959753,0.046875,,,,
+GSE159115,Lymphoid,268-gene score,6,6.0,-0.1063903431679323,0.03125,,,,
+GSE159115,Lymphoid,"263-gene score, P5 genes removed",6,6.0,-0.1024221004418935,0.03125,,,,
+GSE159115,Immune,"268-gene score, equal UMI depth",7,7.0,-0.0662479525491736,0.015625,,,,
+GSE159115,Immune,abundance-matched random gene sets,7,,-0.0693094400503937,,0.0003394217227868,0.00854342506017,0.0,1000.0
+GSE242299,Immune,268-gene score,8,7.0,-0.0443930773121049,0.015625,,,,
+GSE242299,Immune,"263-gene score, P5 genes removed",8,7.0,-0.0440883229839078,0.0234375,,,,
+GSE242299,Myeloid,268-gene score,8,7.0,-0.0432831415168651,0.0390625,,,,
+GSE242299,Myeloid,"263-gene score, P5 genes removed",8,7.0,-0.0433978104003063,0.0390625,,,,
+GSE242299,Lymphoid,268-gene score,8,6.0,-0.0362238351053235,0.109375,,,,
+GSE242299,Lymphoid,"263-gene score, P5 genes removed",8,6.0,-0.0347274962100352,0.109375,,,,
+GSE242299,Immune,"268-gene score, equal UMI depth",8,7.0,-0.0375927354276997,0.0390625,,,,
+GSE242299,Immune,abundance-matched random gene sets,8,,-0.0443930773121049,,0.0061967765653035,0.0088145233098364,0.0,1000.0

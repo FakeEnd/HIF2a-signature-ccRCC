@@ -1,0 +1,23 @@
+# Only the code, the source data and the files listed below are published.
+# Everything else in this folder (downloads, manuscripts, figures) stays local.
+/*
+!/.gitignore
+!/.zenodo.json
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/code/
+!/source_data/
+
+# Builders of an earlier draft of the manuscript; not part of the public analysis code.
+/code/build_manuscript.py
+/code/build_supplement.py
+/code/docx_utils.py
+/code/page_flow.py
+/code/check_layout.py
+/code/paper_numbers.py
+
+.DS_Store
+__pycache__/
+*.pyc

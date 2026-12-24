@@ -1,0 +1,168 @@
+{
+ "bulk_reference": {
+  "reference_mean": 0.0027972274228696445,
+  "reference_sd": 0.05304995731167155,
+  "n_members": 269,
+  "n_background": 19167
+ },
+ "sc159115": {
+  "n_background_measured": 18465,
+  "n_members_measured": 268,
+  "tumour_minus_immune": {
+   "n": 7,
+   "n_negative": 7,
+   "median": -0.06930944005039368,
+   "min": -0.0855362824280532,
+   "max": -0.022637506264358793,
+   "wilcoxon_exact_p": 0.015625
+  },
+  "tumour_minus_endothelial": {
+   "n": 6,
+   "n_negative": 1,
+   "median": 0.005428666690179426,
+   "min": -0.004526742558023739,
+   "max": 0.06806384765735539,
+   "wilcoxon_exact_p": 0.15625
+  },
+  "tumour_minus_mural": {
+   "n": 7,
+   "n_negative": 0,
+   "median": 0.04834506097856047,
+   "min": 0.03159820505102126,
+   "max": 0.08420661844374869,
+   "wilcoxon_exact_p": 0.015625
+  },
+  "equal_cells": {
+   "n": 7,
+   "n_negative": 7,
+   "median": -0.05465371116610168
+  },
+  "score_vs_mki67": {
+   "rho": 0.7500000000000002,
+   "exact_p": 0.06626984126984127,
+   "n": 7
+  },
+  "score_no_p5_vs_p5": {
+   "rho": 0.7857142857142859,
+   "exact_p": 0.04801587301587302,
+   "n": 7
+  }
+ },
+ "sc242299": {
+  "n_background_measured": 18477,
+  "tumour_minus_immune": {
+   "n": 8,
+   "n_negative": 7,
+   "median": -0.044393077312104984,
+   "min": -0.08716105616133735,
+   "max": 0.025515715944960833,
+   "wilcoxon_exact_p": 0.015625
+  },
+  "positive_patients": [
+   "P3"
+  ],
+  "equal_cells": {
+   "n": 6,
+   "n_negative": 6,
+   "median": -0.036865022053224436,
+   "not_eligible": [
+    "P3",
+    "P6"
+   ]
+  },
+  "score_vs_mki67": {
+   "rho": 0.8571428571428572,
+   "exact_p": 0.010714285714285714,
+   "n": 8
+  },
+  "score_no_p5_vs_p5": {
+   "rho": 0.4285714285714286,
+   "exact_p": 0.2992063492063492,
+   "n": 8
+  },
+  "common_background": {
+   "n_genes": 18431,
+   "GSE159115": {
+    "n": 7,
+    "n_negative": 7,
+    "median": -0.06926836253133932,
+    "min": -0.0855707765746502,
+    "max": -0.022634172637336428,
+    "wilcoxon_exact_p": 0.015625
+   },
+   "GSE242299": {
+    "n": 8,
+    "n_negative": 7,
+    "median": -0.0443466030251758,
+    "min": -0.08707200385234537,
+    "max": 0.025886848858717997,
+    "wilcoxon_exact_p": 0.015625
+   }
+  }
+ },
+ "sc242299_library_check": {
+  "libraries_reproduced": 17,
+  "patients": 8,
+  "n_negative": 7,
+  "median": -0.04196214066686718,
+  "wilcoxon_exact_p": 0.0390625,
+  "affected_patients": [
+   "P2",
+   "P3"
+  ],
+  "rest_n": 6,
+  "rest_negative": 6,
+  "rest_median": -0.051929739107198905
+ },
+ "prediction": {
+  "cv_partitions": 100,
+  "neural_better_than_linear_at_weakest_penalty": 59,
+  "weakest_penalty": 0.001
+ },
+ "composition": {
+  "members_median_rho": 0.5353685709207723,
+  "background_median_rho": 0.0005164413258637807,
+  "members_above_0.3": 165,
+  "members_above_0.5": 135,
+  "n_members_excl_mki67": 268,
+  "background_fraction_above_0.3": 0.09228489787279077,
+  "background_fraction_above_0.5": 0.012593925283098741,
+  "background_p90_rho": 0.28923799662012933,
+  "members_above_background_p90": 168,
+  "mannwhitney_p": 1.9558199739266222e-78,
+  "third_cutoffs": [
+   0.24568660031718273,
+   0.747575218540099
+  ],
+  "third_median_rho": {
+   "Lowest third": 0.042310007953672596,
+   "Middle third": 0.5252273998000389,
+   "Highest third": 0.8371394913519301
+  },
+  "third_sizes": {
+   "Lowest third": 89,
+   "Middle third": 89,
+   "Highest third": 90
+  },
+  "subscore_rho_with_mki67_javelin": {
+   "Lowest third": 0.11565657745908685,
+   "Middle third": 0.8717197963506043,
+   "Highest third": 0.9319229806991378
+  },
+  "subscore_rho_with_each_other_javelin": {
+   "Lowest third vs Middle third": 0.32623902852135717,
+   "Lowest third vs Highest third": 0.14546631100734217,
+   "Middle third vs Highest third": 0.9399464739399045
+  }
+ },
+ "excluded_genes": [
+  "CASP16P",
+  "EGFR-AS1",
+  "LINC00460",
+  "MYO19",
+  "RN7SK",
+  "SNORD99",
+  "UHRF1"
+ ],
+ "no_conflict_donors_median": -0.0806013825470656
+}
